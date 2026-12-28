@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>الصوت اللي في الصالة — حكاية قبل النوم بالمصري</title>
+<meta name="description" content="حكاية بالمصري للأطفال من ٣ لـ ٨ سنين. ٣٢ صفحة، رسومات ملوّنة، من Hadoota Books.">
+<style>
+  :root{
+    --cream:#f8f2e4; --paper:#fffdf7; --navy:#1e2b4d; --gold:#b8892b;
+    --ink:#2b2620; --muted:#6d6357; --line:#e6dcc8;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--cream); color:var(--ink);
+    font-family:"Noto Naskh Arabic","Geeza Pro","Al Bayan","Traditional Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+    font-size:19px; line-height:1.85; -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:920px;margin:0 auto;padding:0 18px}
+  a{color:var(--navy)}
+
+  header.top{padding:18px 0 4px;text-align:center}
+  header.top .brand{font-size:15px;color:var(--muted)}
+
+  .hero{display:grid;grid-template-columns:1fr;gap:22px;align-items:center;padding:10px 0 26px}
+  .hero .cover{order:-1;text-align:center}
+  .hero .cover .pg{
+    display:inline-block;width:min(74vw,300px);
+    box-shadow:0 14px 34px rgba(30,43,77,.28);border-radius:6px;
+  }
+  h1{font-size:clamp(28px,7.4vw,44px);line-height:1.35;margin:0 0 6px;color:var(--navy);font-weight:700}
+  .sub{font-size:clamp(17px,4.6vw,21px);color:var(--gold);margin:0 0 16px;font-weight:700}
+  .pitch{font-size:clamp(18px,4.9vw,22px);margin:0 0 14px}
+  .pitch strong{color:var(--navy)}
+  .spec-line{font-size:16px;color:var(--muted);margin:0 0 20px;display:flex;flex-wrap:wrap;gap:6px 14px}
+  .spec-line span{white-space:nowrap}
+
+  .btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;
+    padding:15px 30px;border-radius:999px;font-size:19px;font-weight:700;
+    box-shadow:0 8px 20px rgba(30,43,77,.22)}
+  .btn-note{display:block;font-size:14px;color:var(--muted);margin-top:10px}
+
+  section{padding:26px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(21px,5.4vw,27px);color:var(--navy);margin:0 0 6px}
+  .lede{color:var(--muted);font-size:16px;margin:0 0 18px}
+
+  /* page crops from one sprite: 3x3 grid, 600x850 cells */
+  .pg{background-image:url(spreads-520.jpg);background-size:300% 300%;
+      background-repeat:no-repeat;aspect-ratio:600/850;width:100%;
+      background-color:#f8f2e4}
+  .c0{background-position:0% 0%}
+  .c1{background-position:50% 0%}
+  .c2{background-position:100% 0%}
+  .c3{background-position:0% 50%}
+  .c4{background-position:50% 50%}
+  .c5{background-position:100% 50%}
+  .c6{background-position:0% 100%}
+  .c7{background-position:50% 100%}
+  .c8{background-position:100% 100%}
+
+  .gallery{display:grid;grid-template-columns:1fr;gap:16px}
+  figure{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:10px;
+    overflow:hidden;box-shadow:0 4px 14px rgba(30,43,77,.06)}
+  figure .pg{cursor:zoom-in}
+  figcaption{font-size:15px;color:var(--muted);padding:9px 12px;border-top:1px solid var(--line);background:#fdf9ef}
+
+  ul.inside{list-style:none;padding:0;margin:0}
+  ul.inside li{padding:11px 0;border-bottom:1px dashed var(--line);font-size:17px}
+  ul.inside li:last-child{border-bottom:0}
+  ul.inside li b{color:var(--navy)}
+
+  table.ship{width:100%;border-collapse:collapse;font-size:16px;margin-top:8px}
+  table.ship th,table.ship td{padding:9px 6px;border-bottom:1px solid var(--line);text-align:right}
+  table.ship th{color:var(--navy);font-weight:700}
+  table.ship td.num{direction:ltr;text-align:left;white-space:nowrap}
+
+  .en{direction:ltr;text-align:left;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    font-size:16px;line-height:1.7;color:#4a4238}
+  .en h2{direction:ltr;text-align:left}
+
+  footer{padding:24px 0 120px;text-align:center;font-size:14px;color:var(--muted)}
+
+  .bar{position:fixed;inset-inline:0;bottom:0;background:rgba(248,242,228,.97);
+    border-top:1px solid var(--line);padding:10px 14px;display:flex;gap:12px;
+    align-items:center;justify-content:center;z-index:40}
+  .bar .btn{padding:12px 22px;font-size:17px}
+  .bar span{font-size:14px;color:var(--muted)}
+
+  #lb{position:fixed;inset:0;background:rgba(20,18,15,.95);display:none;z-index:100;
+    align-items:center;justify-content:center;padding:8px;cursor:zoom-out}
+  #lb.on{display:flex}
+  #lb .pg{width:auto;height:auto;max-width:100%;max-height:100%;
+    aspect-ratio:600/850;width:min(100%,calc((100vh - 16px) * 0.7059))}
+
+  @media(min-width:700px){
+    .hero{grid-template-columns:1.15fr .85fr;gap:34px}
+    .hero .cover{order:0}
+    .gallery{grid-template-columns:1fr 1fr}
+    footer{padding-bottom:40px}
+    .bar{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="top wrap">
+  <div class="brand">حدوتة · Hadoota Books</div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="cover"><div class="pg c0"></div></div>
+    <div>
+      <h1>الصوت اللي في الصالة</h1>
+      <p class="sub">حكاية قبل النوم بالمصري</p>
+      <p class="pitch">لو طفلك بقى يرد عليك بالإنجليزي وانت بتكلمه بالمصري، الكتاب ده <strong>بيرجّع له الكلمات اللي سمعها منك أول مرة</strong>.</p>
+      <p class="spec-line"><span>٣٢ صفحة</span><span>من ٣ لـ ٨ سنين</span><span>مقاس A5</span><span>رسومات ملوّنة</span><span>غلاف مطفي</span></p>
+      <a class="btn" href="https://www.lulu.com/shop/hadoota-books/the-sound-in-the-living-room/paperback/product-nvy9n76.html">اطلب نسخة من Lulu</a>
+      <span class="btn-note">الدفع والشحن من Lulu مباشرة. الطباعة ٣ لـ ٥ أيام عمل.</span>
+    </div>
+  </div>
+</div>
+
+<section class="wrap">
+  <h2>من جوه الكتاب</h2>
+  <p class="lede">٨ صفحات زي ما هي مطبوعة، من غير تعديل. اضغط على أي صفحة تكبّرها.</p>
+  <div class="gallery">
+    <figure><div class="pg c1"></div><figcaption>صفحة «قبل ما تقرا» — إزاي تقراها مع طفلك</figcaption></figure>
+    <figure><div class="pg c2"></div><figcaption>صفحة الشخصيات: نور، آدم، ماما، والقطة</figcaption></figure>
+    <figure><div class="pg c3"></div><figcaption>«كانت نور في أوضتها، وسمعت صوت غريب جاي من الصالة.»</figcaption></figure>
+    <figure><div class="pg c4"></div><figcaption>«الصوت جه تاني، ونور حست إن قلبها بيدق بسرعة.»</figcaption></figure>
+    <figure><div class="pg c5"></div><figcaption>«ندهت نور على مامتها بصوت صغير: ماما، ممكن تنوري معايا؟»</figcaption></figure>
+    <figure><div class="pg c6"></div><figcaption>«مامتها جت، ومشيت معاها لحد باب الصالة.»</figcaption></figure>
+    <figure><div class="pg c7"></div><figcaption>«مفيش حاجة مخيفة. الصوت كان الشباك بيتحرك من الهوا.»</figcaption></figure>
+    <figure><div class="pg c8"></div><figcaption>«الشجاعة مش إنك متخافش، الشجاعة إنك تطلب مساعدة.»</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>إيه اللي جوه</h2>
+  <ul class="inside">
+    <li><b>الحكاية كلها بالمصري</b> اللي بنتكلمه في البيت، مش بالفصحى ومش إنجليزي.</li>
+    <li><b>١٥ صفحة حكاية</b>، ورسومات ملوّنة على كل صفحة فيها.</li>
+    <li><b>صفحة «قبل ما تقرا»</b> تقولك إزاي تقراها مع طفلك.</li>
+    <li><b>صفحة الشخصيات</b>: نور، ماما، آدم، والقطة.</li>
+    <li><b>سؤال قبل النوم</b> بعد الحكاية، وتلات أسئلة تانية، وصفحة بتقول الحكاية دي عن إيه.</li>
+    <li><b>مفيش اسم مطبوع جوه الكتاب</b>، فينفع هدية لأي طفل من ٣ لـ ٨ سنين.</li>
+  </ul>
+</section>
+
+<section class="wrap">
+  <h2>الطباعة والتوصيل</h2>
+  <p class="lede">الكتاب بيتطبع ويتبعت من Lulu، والطباعة عادة ٣ لـ ٥ أيام عمل. المدة الكاملة من الطلب للتسليم، بأرقام Lulu نفسها (ديسمبر ٢٠٢٦):</p>
+  <table class="ship">
+    <tr><th>البلد</th><th>أسرع طريقة</th><th>أرخص طريقة</th></tr>
+    <tr><td>أمريكا</td><td class="num">7–11 يوم عمل</td><td class="num">13–17 يوم عمل</td></tr>
+    <tr><td>إنجلترا</td><td class="num">4–6</td><td class="num">6–8</td></tr>
+    <tr><td>كندا</td><td class="num">10–14</td><td class="num">17–21</td></tr>
+    <tr><td>أستراليا</td><td class="num">7–11</td><td class="num">10–14</td></tr>
+    <tr><td>فرنسا</td><td class="num">14–15</td><td class="num">17–18</td></tr>
+    <tr><td>ألمانيا</td><td class="num">14–15</td><td class="num">21–22</td></tr>
+    <tr><td>الإمارات</td><td class="num">12–16</td><td class="num">25–29</td></tr>
+  </table>
+  <p class="lede" style="margin-top:12px">الشحن والدفع بيتحسبوا على Lulu حسب عنوانك، ومفيش رسوم زيادة مننا.</p>
+</section>
+
+<section class="wrap en">
+  <h2>In English</h2>
+  <p><b>The Sound in the Living Room</b> — a bedtime story in Egyptian Arabic, for children aged 3 to 8.</p>
+  <p>If your child has started answering you in English while you speak to them in Egyptian Arabic, this book gives the words back in the dialect they heard from you first. One complete story, written the way it is spoken at home, not in Modern Standard Arabic.</p>
+  <p>On a quiet night Noor hears a strange sound coming from the living room. The flat is silent, and the cat sits beside her as if to reassure her. She moves towards the sound one step at a time, and finds that what frightened her was something small. What she learns is that courage is not never being scared; courage is asking for help.</p>
+  <p>32 pages, full-colour illustrations on every story page, A5 (5.83 x 8.27 in), matte cover. A “before you read” page, a character page, one bedtime question after the story plus three more, and a page on what the story is about. No child’s name is printed inside, so it works as a gift for any child.</p>
+  <p>Printed and shipped by Lulu. Printing usually takes 3 to 5 business days, then delivery. The table above is Lulu’s own estimate, checked in December 2026.</p>
+</section>
+
+<footer class="wrap">
+  <p>Hadoota Books · الكتاب متاح على Lulu Bookstore<br>الصور من ملف الطباعة نفسه.</p>
+</footer>
+
+<div class="bar">
+  <a class="btn" href="https://www.lulu.com/shop/hadoota-books/the-sound-in-the-living-room/paperback/product-nvy9n76.html">اطلب نسخة</a>
+  <span>من Lulu مباشرة</span>
+</div>
+
+<div id="lb"><div class="pg" id="lbpg"></div></div>
+<script>
+  (function(){
+    var lb=document.getElementById('lb'), lbp=document.getElementById('lbpg');
+    document.querySelectorAll('.gallery .pg').forEach(function(el){
+      el.addEventListener('click',function(){
+        lbp.className='pg '+el.classList[1];
+        lb.classList.add('on');
+      });
+    });
+    lb.addEventListener('click',function(){ lb.classList.remove('on'); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') lb.classList.remove('on'); });
+  })();
+</script>
+</body>
+</html>
